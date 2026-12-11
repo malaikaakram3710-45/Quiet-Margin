@@ -1,0 +1,6 @@
+{
+  "name": "Quiet Margin",
+  "description": "A cozy, distraction-free daily planner, study hub, and life tracker designed like a warm paper notebook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
